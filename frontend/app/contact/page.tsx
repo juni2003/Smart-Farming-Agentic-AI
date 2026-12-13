@@ -23,7 +23,7 @@ export default function ContactPage() {
               placeholder="Tell us about your experience..."
             />
           </label>
-          <button className="rounded-full bg-leaf-600 px-6 py-3 text-sm font-semibold text-white shadow-soft">
+          <button className="rounded-full bg-leaf-600 px-6 py-3 text-sm font-semibold text-white shadow-soft hover:bg-leaf-700 transition">
             Send Feedback
           </button>
         </form>
