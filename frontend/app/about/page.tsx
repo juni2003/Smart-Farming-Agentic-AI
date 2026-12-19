@@ -35,7 +35,7 @@ export default function AboutPage() {
         <div className="rounded-2xl border border-sun-200 bg-sun-50 p-6">
           <h4 className="text-lg font-semibold text-slate-900">Limitations</h4>
           <p className="mt-2 text-sm">
-            Predictions depend on data quality and image clarity. Always validate recommendations with local agronomy knowledge before
+            Predictions depend on data quality and environmental factors. Always validate recommendations with local agronomy knowledge before
             large-scale decisions.
           </p>
         </div>
