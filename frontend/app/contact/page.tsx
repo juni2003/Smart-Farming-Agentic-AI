@@ -9,7 +9,7 @@ export default function ContactPage() {
         <form className="grid gap-4">
           <label className="text-sm text-slate-700">
             Name
-            <input className="mt-2 w-full rounded-xl border border-leaf-100 px-4 py-2 shadow-soft" placeholder="Your name" />
+            <input className="mt-2 w-full rounded-xl border border-leaf-100 px-4 py-2 shadow-soft" placeholder="Your name" required />
           </label>
           <label className="text-sm text-slate-700">
             Email
